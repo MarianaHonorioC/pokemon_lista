@@ -1,0 +1,62 @@
+<ion-content [fullscreen]="true">
+  <ion-header [translucent]="true" style="position: fixed;">
+    <ion-toolbar>
+      <ion-title>Pokemon</ion-title>
+
+      <ion-buttons class="btn_home" slot="end" style="margin-right:20px;">
+        <ion-button routerLink="/descobrir">Descobrir
+        </ion-button>
+      </ion-buttons>
+
+      <ion-buttons class="btn_favoritos" slot="end" style="margin-right:20px;">
+        <ion-button routerLink="/favoritos">Favoritos
+        </ion-button>
+      </ion-buttons>
+    </ion-toolbar>
+  </ion-header>
+
+  <div class="home_conteudo">
+    <div id="container">
+      <div class="home_conteudo_p1">
+        <div class="home_descobrir">
+          <div class="home_descubra_div">
+            <h1>Descubra seu Pokemon</h1>
+            <ion-buttons class="home_btn">
+              <ion-button class="home_btn" routerLink="/descobrir">
+                Descobrir
+              </ion-button>
+            </ion-buttons>
+          </div>
+          <div class="home_pokemon">
+            <img src="assets/img/pikachu.png" alt="Pikachu" width="240">
+          </div>
+        </div>
+      </div>
+
+
+      <div class="home_conteudo_p2">
+        <div class="home_meio">
+          <img src="assets/img/pokemon_home.png" alt="Pikachu" max_width="100%" width="480">
+          <div class="home_meio_detalhe"></div>
+          <div class="home_meio_texto">
+            <h3>Universo Pokemon</h3>
+            <p>O universo Pokémon gira em torno de treinadores que capturam, treinam e batalham com criaturas chamadas Pokémon. Cada espécie possui habilidades e tipos específicos, que influenciam estratégias de combate. Os treinadores exploram regiões diversas, enfrentam ginásios e vilões, e buscam se tornar Mestres Pokémon, enquanto criaturas evoluem e desenvolvem poderes únicos, formando um mundo rico em aventuras e amizade.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="home_conteudo_p3">
+        <div class="home_final">
+          <h1>Quem somos?</h1>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut faucibus nisl id neque laoreet, eleifend eleifend metus suscipit. Fusce at justo rutrum, ultricies ante quis, scelerisque eros. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec eget euismod ante, vitae placerat velit. Quisque non massa metus. Cras iaculis blandit sapien, quis egestas ipsum gravida sed. Cras ullamcorper egestas odio, id tincidunt quam tempus sit amet. Cras cursus vestibulum sapien, ut pellentesque augue commodo condimentum. Ut leo ex, finibus in rhoncus mattis, feugiat vitae risus.</p>
+        </div>
+      </div>
+
+      <div class="rodape">
+        <p>Todos os direitos reservados.</p>
+      </div>
+
+    </div>
+  </div>
+</ion-content>

@@ -1,0 +1,57 @@
+<ion-header [translucent]="true" style="position: fixed;">
+    <ion-toolbar>
+        <ion-title>Pokemon</ion-title>
+
+        <ion-buttons slot="end" style="gap: 10px;">
+            <ion-button routerLink="/home">Início</ion-button>
+            <ion-button routerLink="/descobrir">Descobrir</ion-button>
+        </ion-buttons>
+    </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+    <div class="descobrir_conteudo">
+        <div class="descobrir_conteudo_p1">
+            <div class="descobrir_lista">
+                <div class="descobrir_lista_grid">
+                    <div *ngFor="let p of favoritos" class="descobrir_pokemon_card">
+                        <div class="descobrir_pokemon_titulo">
+                            <img [src]="p.sprites.front_default" alt="{{p.name}}" />
+                            <div>
+                                <h3>{{ p.name | titlecase }}</h3>
+                                <ion-button expand="block" color="danger" (click)="removerFavorito(p)">
+                                    Remover
+                                </ion-button>
+                            </div>
+                        </div>
+                        <p><strong>Experiência Base:</strong> {{ p.base_experience }}</p>
+                        <p><strong>Altura:</strong> {{ p.height }}</p>
+                        <p><strong>Peso:</strong> {{ p.weight }}</p>
+                        <p>
+                            <strong>Tipos:</strong>
+                            <span *ngFor="let t of p.types; let i = index">
+                                {{ t.type.name }}<span *ngIf="i < p.types.length - 1">, </span>
+                            </span>
+                        </p>
+                        <p>
+                            <strong>Habilidades:</strong>
+                            <span *ngFor="let h of p.abilities; let i = index">
+                                {{ h.ability.name }}<span *ngIf="i < p.abilities.length - 1">, </span>
+                            </span>
+                        </p>
+                        <p>
+                            <strong>Estatísticas:</strong>
+                            <span *ngFor="let s of p.stats; let i = index">
+                                {{ s.stat.name }}: {{ s.base_stat }}<span *ngIf="i < p.stats.length - 1">, </span>
+                            </span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="rodape">
+            <p>Todos os direitos reservados.</p>
+        </div>
+    </div>
+</ion-content>
